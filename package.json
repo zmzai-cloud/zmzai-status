@@ -1,0 +1,30 @@
+{
+  "name": "zmzai-status",
+  "version": "0.1.0",
+  "private": true,
+  "description": "zmzai 全站状态页：9+2 服务健康探测 + 状态展示 + 状态翻转告警（webhook / SMTP）",
+  "scripts": {
+    "dev": "next dev -p 3006",
+    "build": "next build",
+    "start": "next start -p 3006",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@zmzai/contracts": "github:zmzai-cloud/zmzai-contracts#main",
+    "next": "15.5.21",
+    "nodemailer": "^9.0.3",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "zod": "3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.1",
+    "@types/nodemailer": "^7.0.11",
+    "@types/react": "19.2.17",
+    "@types/react-dom": "19.2.3",
+    "typescript": "5.9.3",
+    "vitest": "^4.1.10"
+  },
+  "packageManager": "pnpm@10.34.5+sha512.a4ee05f2f73658255bd6a89859c065a45c28a57daefae2c893a168ee2b73168c37b91e83e57ea67654ad03f03031746430e8bce38e362e042605fb8abc80192e"
+}
